@@ -1,5 +1,5 @@
 # Glass & Cigar Project 1: PAC-MAN
-![](https://th.bing.com/th/id/OIG2.yuL1ErGj9MOlH4XJJ1Tc?pid=ImgGn)
+![Glass & Cigar logo](https://th.bing.com/th/id/OIG2.yuL1ErGj9MOlH4XJJ1Tc?pid=ImgGn)
 
 Pac man is a game were the character with the same name as the title will have to eat all the balls in the level without being touched by the ghosts to win and go to the next level.
 
