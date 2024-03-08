@@ -21,3 +21,18 @@ Pac-Man's commercial success has become evident through its unprecedented revenu
 
 * Sound: Pac-Man featured simple sound hardware capable of producing basic tones and sounds, in wich featured the iconic music and SFX
 
+## History
+
+POR REVISAR 
+
+"Pac-Man" is an iconic arcade game created by the Japanese company Namco, now known as Bandai Namco Entertainment. It was designed by Toru Iwatani, who drew inspiration from the concept of eating and the Japanese character for mouth, "kuchi," which resembles Pac-Man's shape.
+
+The original Pac-Man arcade game was released in Japan in May 1980 and quickly became a global phenomenon. It was distributed internationally by Midway Games, which also released it in North America later that year.
+
+The hardware for the original Pac-Man arcade machine consisted of custom-designed components typical of early arcade cabinets. It featured a dedicated microprocessor, sound chips, and simple graphics hardware capable of rendering the game's iconic characters and maze-like levels.
+
+"Pac-Man" features a simple yet addictive gameplay premise. Players control the titular character, Pac-Man, navigating him through a maze filled with dots while avoiding four colorful ghosts: Blinky, Pinky, Inky, and Clyde. The goal is to clear each maze by eating all the dots while avoiding contact with the ghosts. Pac-Man can temporarily turn the tables on the ghosts by consuming power pellets, allowing him to chase and eat them for extra points.
+
+Over the years, "Pac-Man" has seen numerous adaptations and versions across various platforms, including home consoles, handheld devices, and computers. Some notable versions include "Ms. Pac-Man," a popular sequel featuring new maze layouts and gameplay mechanics, and "Pac-Man Championship Edition," a modern update with enhanced graphics and new gameplay modes.
+
+"Pac-Man" remains one of the most recognizable and beloved video game franchises globally, inspiring merchandise, spin-offs, animated series, and even a feature film. Its simple yet addictive gameplay, iconic characters, and enduring legacy continue to captivate audiences of all ages, making "Pac-Man" an integral part of gaming history.
