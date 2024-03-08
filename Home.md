@@ -1,1 +1,12 @@
-Welcome to the Glass-Cigar-Project-1-Pac-man wiki!
+# Glasses & Cigar Project 1: PAC-MAN
+![Glass & Cigar logo](https://th.bing.com/th/id/OIG2.yuL1ErGj9MOlH4XJJ1Tc?pid=ImgGn)
+_Glass & Cigar logo_
+
+Pac-Man is a 1980 arcade game were players control the character with the same name and guide him through a maze to eat dots while avoiding 4 ghosts.
+
+![Pac-man](https://imagenes.elpais.com/resizer/CBSTZ_2sbuQqZAyVPPRpg5Xgq4E=/1200x0/cloudfront-eu-central-1.images.arcpublishing.com/prisa/OA7MOGJ43VVXSDWCDCGZZB2PRA.jpg)
+_Pac-Man_
+
+## Team Members
+Enzo
+Guille
