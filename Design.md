@@ -26,8 +26,7 @@ There are many objects in a "Pac-Man" level, such as: the player character (Pac-
 ![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/62a081a1-5ac6-4454-8c58-e9e9310e02eb)
 ![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/f59c495d-62de-41f1-9c34-d033a69c8f08)
 ![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/4cf0cb1b-fc89-4587-8c24-5ab00eaa0d6e)
-![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/3ca1b1f0-63fa-44e1-a3dc-7e5d989ba776)
-
+![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/5906104f-a381-46f0-9651-5a2676de8a7b)
 # Controlls
 
 There are two types of controllers to play this game. One can use the arrow keys (up,down,left,right) in a keyboard, or a gamepad can be used, such as a directional pad or a analog stick. Other controllers like mouse are not applicable, because they are not typically used.
