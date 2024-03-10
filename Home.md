@@ -7,8 +7,8 @@ Pac-Man is a 1980 arcade game were players control the character with the same n
 ![Pac-man](https://imagenes.elpais.com/resizer/CBSTZ_2sbuQqZAyVPPRpg5Xgq4E=/1200x0/cloudfront-eu-central-1.images.arcpublishing.com/prisa/OA7MOGJ43VVXSDWCDCGZZB2PRA.jpg)
 _Pac-Man_
 
-## Team Members
-Enzo Anisa Megrini
+## Team Members & Index
+Enzo Anisa Megrini ([Ddk18](https://github.com/Ddk18))
 * [Home](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki)
 * [General Analysis](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/General-analysis)
 * [UI](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/UI)
