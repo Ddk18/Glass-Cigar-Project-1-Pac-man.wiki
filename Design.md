@@ -9,10 +9,9 @@ The narrative revolves arround Pac-Man and his quest to collect all the pellets 
 To analyze the levels of "Pac-Man", 5 different categories can be reviewed:
 
 * Dificulty: Each level increases its difficulty by making Pac-Man and the ghosts faster, the higher the level, the faster they go. This is the only way in which the game gets harder, as the labyrinth never changes.
-* Items/Power-ups: Although the only items in "Pac-Man" are pallets, there are some that are different. These are Power Pallets, and allow Pac-Man to turn the tables against the ghosts, and temporarely give him the ability to eat the ghosts.
+* Items/Power-ups: Although the only items in "Pac-Man" are pallets, there are some that are different ones, these are Power Pallets, and allow Pac-Man to turn the tables against the ghosts, and temporarely give him the ability to eat the ghosts.
 * Enemies: There are only four enemies in "Pac-Man", and these are Blinky, Pinky, Inky and Clyde; the red,pink blue and orange ghosts respectively. Each of these ghosts have their unique behavior patter, adding complexity to the game.
-* Bosses: There are no traditional bosses, but the ghosts themselves make up for a tough fight  while atempting to get all the pellets.
-* Collision Layout: Pac-Man collides with two things: walls and the ghosts. If Pac-man collides with a wall, he will not move untill the player presses another directional key. If Pac-Man collides with a ghosts, however, he will lose a life.
+* Collision Layout: Pac-Man collides with two things: walls and the ghosts. If Pac-man collides with a wall, he will not move untill the player presses another directional key. If Pac-Man collides with a ghosts, he will lose a life.
 
 
 # Gameplay
