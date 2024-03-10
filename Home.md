@@ -17,3 +17,15 @@ Enzo Anisa Megrini ([Ddk18](https://github.com/Ddk18))
 Guillem Giménez Montealegre ([GuilleElToro](https://github.com/GuilleElToro))
 * [Art](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/Art)
 * [Design](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/Design)
+
+
+# Webgraphy
+https://en.wikipedia.org/wiki/List_of_maze_video_games
+https://en.wikipedia.org/wiki/Rally-X
+https://en.wikipedia.org/wiki/Pac-Man
+https://www.pixelatedarcade.com/games/pac-man/techspecs
+https://es.wikipedia.org/wiki/Memoria_de_solo_lectura
+https://es.wikipedia.org/wiki/Ms._Pac-Man
+https://es.wikipedia.org/wiki/Pac-Man_Championship_Edition
+https://www.youtube.com/watch?v=dScq4P5gn4A&t=62s
+https://www.youtube.com/watch?v=SPjEhbRFTUk
