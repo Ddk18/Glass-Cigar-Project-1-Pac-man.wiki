@@ -2,7 +2,7 @@ POR REVISAR!!!
 
 Mood Analysis
 
-"Pac-Man"'s art style exudes a playfull and cheerful mood. The colorful sprites and the maze design bulid up a lighthearted atmosphere. While the player might think of the ghosts of frightening creatures, the animations, explersions and colors add an element of playfulness to the visuals of the game. Overall, the art in "Pac-Man" leans towards a classic arcade  look with fun and accessibility as its focus.
+"Pac-Man"'s art style exudes a playfull and cheerful mood. The colorful sprites and the maze design bulid up a lighthearted atmosphere. While the player might think of the ghosts of frightening creatures, the animations, explersions and colors add an element of playfulness to the visuals of the game. Overall, the art in "Pac-Man" leans towards a classic arcade  look with fun and accessibility as its focus. 
 
 Level art
 
