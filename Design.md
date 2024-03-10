@@ -23,6 +23,9 @@ The rules of the game include movement, ghost behaviour, power-up effect and sco
 
 There are many objects in a "Pac-Man" level, such as: the player character (Pac-Man), the non-playable characters (ghosts), room objects like walls, pellets and power pellets, the scoring objets (pellets to score points, and power pellets to eat the ghotst, whitch gives points) and controller objects (this being the inputs for controlling Pac-Man).
 
+![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/7de5dbb9-8251-4628-a4ca-d1ea711d964e)
+
+
 # Controlls
 
 There are two types of controllers to play this game. One can use the arrow keys (up,down,left,right) in a keyboard, or a gamepad can be used, such as a directional pad or a analog stick. Other controllers like mouse are not applicable, because they are not typically used.
