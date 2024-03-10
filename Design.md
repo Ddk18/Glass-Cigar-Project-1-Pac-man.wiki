@@ -25,3 +25,5 @@ There are many objects in a "Pac-Man" level, such as: the player character (Pac-
 # Controlls
 
 There are two types of controllers to play this game. One can use the arrow keys (up,down,left,right) in a keyboard, or a gamepad can be used, such as a directional pad or a analog stick. Other controllers like mouse are not applicable, because they are not typically used.
+
+![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/bac57d6a-8d7c-43fa-ae34-25e2c0f8b8c6)
