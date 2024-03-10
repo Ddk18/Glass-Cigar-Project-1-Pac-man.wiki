@@ -1,10 +1,10 @@
 POR REVISAR!!!
 
-Narrative Structure
+# Narrative Structure
 
 "Pac-Man" is a classic arcade game released in 1980, by NAMCO. The narrative revolves arround Pac-Man and his quest to collect all the pellets from the maze-like levels, while avoiding four ghosts. His goal is to consume all the pellets before the ghosts capture him.
 
-Level Analisis
+# Level Analisis
 
 To analyze the levels of "Pac-Man", 5 different categories can be reviewed:
 
@@ -14,7 +14,7 @@ To analyze the levels of "Pac-Man", 5 different categories can be reviewed:
 * Bosses: There are no traditional bosses, but the ghosts themselves make up for a tough fight  while atempting to get all the pellets.
 * Collision Layout: Pac-Man collides with two things: walls and the ghosts. If Pac-man collides with a wall, he will not move untill the player presses another directional key. If Pac-Man collides with a ghosts, however, he will lose a life.
 
-Gameplay
+# Gameplay
 
 The mechanics of the game are quite simple. The player nevigates the maze controlling Pac-Man with the directional controls (up,down,left,right) and Pac-Man will automatically move in the chosen direction. He will only stop if he encounters a wall or the player changes direction. One special mechanic is that if Pac-Man goes through one of the tunnels from the sides, he will apear in the opposite side of the maze.
 
@@ -22,6 +22,6 @@ The rules of the game include movement, ghost behaviour, power-up effect and sco
 
 There are many objects in a "Pac-Man" level, such as: the player character (Pac-Man), the non-playable characters (ghosts), room objects like walls, pellets and power pellets, the scoring objets (pellets to score points, and power pellets to eat the ghotst, whitch gives points) and controller objects (this being the inputs for controlling Pac-Man).
 
-Controlls
+# Controlls
 
 There are two types of controllers to play this game. One can use the arrow keys (up,down,left,right) in a keyboard, or a gamepad can be used, such as a directional pad or a analog stick. Other controllers like mouse are not applicable, because they are not typically used.
