@@ -14,7 +14,6 @@ To analyze the levels of "Pac-Man", 5 different categories can be reviewed:
 * Bosses: There are no traditional bosses, but the ghosts themselves make up for a tough fight  while atempting to get all the pellets.
 * Collision Layout: Pac-Man collides with two things: walls and the ghosts. If Pac-man collides with a wall, he will not move untill the player presses another directional key. If Pac-Man collides with a ghosts, however, he will lose a life.
 
-![The four ghotst](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAAFVBMVEX/////uP//uFH/AAAA///e3v8hIf/N1M90AAABoUlEQVR4nO3asVLrMBRF0RAI///JFGk0c3NkGcsMVtYuny/irO4V3G6S9O/7DM16/yM0632ArQC2AtjoFEAaPQuTRk/DAAAAXBawd/pext7puxkAAACXBdRBj6Y0ut6cMX2IAQAAsBDgERq5GQG092lougEAAHg3wHfTyE0fkNhper0BAABYD/BZOgJ4fq3TZwFeMAAAAJYD1Il7b/qAFpwA/RsAAIB3ABwpAZ614+rXkRsAAACAI4DjAQAAAAAAAAAAAAAArAdIpD44vdMHHP8KAACwEuBWGgGkn6r/Hn/94a8AAABXB0iSJCl1D816/ys0632ArQC2AtjoFED7x0YJ0N7MGj0NAwAAcFlA+sPrdnq6OWP6bgYAAMBlAe24WgWkm/709j4N7d8AAAAA/A6QfipNTzcAAABrA+rEeyjdpPfrf/7quJEbAACA9QBp4pHa98fHjdy8YAAAAAAMAJ71Z43fAAAAAPwOMCsAAAAAAAAAAAAAAAAAAAAAgPMAx79WQCL1wekdAACANQB1ytyv6VeOAMZfAwAAuDpAkv68H5xLEJgFZWbbAAAAAElFTkSuQmCC)
 
 # Gameplay
 
