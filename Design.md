@@ -26,6 +26,8 @@ There are many objects in a "Pac-Man" level, such as: the player character (Pac-
 ![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/62a081a1-5ac6-4454-8c58-e9e9310e02eb)
 ![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/f59c495d-62de-41f1-9c34-d033a69c8f08)
 ![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/4cf0cb1b-fc89-4587-8c24-5ab00eaa0d6e)
+![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/a41d73f0-a4c9-44d6-95ff-253712574708)
+
 
 # Controlls
 
