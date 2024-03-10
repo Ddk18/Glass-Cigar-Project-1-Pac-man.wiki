@@ -9,6 +9,8 @@ _Pac-Man_
 
 ## Team Members
 Enzo Anisa Megrini
-
+* [Home](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki)
+* [General Analysis](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/General-analysis)
+* [UI](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/UI)
 
 Guillem
