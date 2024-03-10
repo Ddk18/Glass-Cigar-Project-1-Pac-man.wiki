@@ -29,3 +29,7 @@ Guillem Giménez Montealegre ([GuilleElToro](https://github.com/GuilleElToro))
 * https://es.wikipedia.org/wiki/Pac-Man_Championship_Edition
 * https://www.youtube.com/watch?v=dScq4P5gn4A&t=62s
 * https://www.youtube.com/watch?v=SPjEhbRFTUk
+* https://www.thoughtco.com/pac-man-game-1779412
+* https://www.designoriented.net/blog/2015/06/30/2015630pac-man-design-variables-of-difficulty/
+* https://en.wikipedia.org/wiki/Pac-Man#:~:text=The%20objective%20of%20the%20game,%E2%80%94who%20pursue%20Pac%2DMan.
+* https://uofcmediastudies.wixsite.com/vgs2019/post/game-review-pac-man-1980
