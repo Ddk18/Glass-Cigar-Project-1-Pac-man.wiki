@@ -18,7 +18,10 @@ The ui for the game over is also similar to the main game ui, in this menu the g
 
 ![](https://scontent.fbcn12-1.fna.fbcdn.net/v/t39.30808-6/431065205_1075324220363376_6950356194222720622_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=5f2048&_nc_ohc=sZoNHqE6WggAX8DjjFy&_nc_ht=scontent.fbcn12-1.fna&cb_e2o_trans=t&oh=00_AfC1q4XZw-fKTNPmHr56y-vdVrv8KhoJN2aQhIzkXMEQ2g&oe=65F31ED4)
 
-## HUD Analysis
+
+
+
+# HUD Analysis
 
 1. The score display is located at the top of the screen showing the players score.
 
