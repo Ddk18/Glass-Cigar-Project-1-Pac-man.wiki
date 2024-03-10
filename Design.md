@@ -1,3 +1,5 @@
+POR REVISAR!!!
+
 Narrative Structure
 
 "Pac-Man" is a classic arcade game released in 1980, by NAMCO. The narrative revolves arround Pac-Man and his quest to collect all the pellets from the maze-like levels, while avoiding four ghosts. His goal is to consume all the pellets before the ghosts capture him.
