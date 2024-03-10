@@ -13,9 +13,9 @@ Pac-Man's commercial success has become evident through its unprecedented revenu
 
 * GPU : Pac-Man didn't feature a dedicated GPU, instead, its graphics were rendered using sprites and raster graphics techniques, something common in arcade machines.
 
-* Memory: Pac-Man's utilized ROM (Read-Only Memory) to store game data, including graphics, sound effects, and programming.
+* Memory: Pac-Man's utilized Read-Only Memory to store game data, including graphics, sound effects, and programming.
 
-* Resolution: The Pac-Man arcade machine displayed graphics with a resolution of 224x288 pixels the standard resolution for arcade machines of the time.
+* Resolution: The Pac-Man arcade was displayed  with a resolution of 224x288 pixels.
 
 * FPS : Pac-Man operated at a fixed frame rate of 60 fps.
 
@@ -23,10 +23,7 @@ Pac-Man's commercial success has become evident through its unprecedented revenu
 
 ## History
 
-POR REVISAR 
 
-"Pac-Man" has been an iconic arcade game created by the Japanese company Bandai Namco Entertainment that was released in Japan in May 1980. It was designed by Toru Iwatani, who drew inspiration from the concept of eating and the Japanese character for mouth, which resembles Pac-Man's and was distributed internationally by Midway Games, which also released it in North America later the same year.
+Pac-Man has been an iconic arcade game created by the Japanese company Bandai Namco that was released in Japan the 22 May 1980. It was designed by Toru Iwatani, who drew it inspired from the concept of eating and the Japanese character for mouth, which resembles Pac-Man's shape; and was distributed internationally by Midway Games, which also released it in North America later the same year.
 
-Over the years, "Pac-Man" has seen numerous adaptations and versions across various platforms, including home consoles, handheld devices, and computers. Some versions could be "Ms. Pac-Man", a popular sequel with new mazes and gameplay, and "Pac-Man Championship Edition", an update with better graphics and new gameplay modes.
-
-"Pac-Man" remains one of the most recognized video game franchises globally, inspiring merchandise, cameos, spin-offs and animated series. Its iconic character and enduring legacy made "Pac-Man" an important part of gaming history.
+Over the years, "Pac-Man" has went trough multiples adaptations and versions across various platforms. Some versions could be "Ms. Pac-Man", a popular sequel with new mazes and gameplay one year after the release of the original game, and "Pac-Man Championship Edition", an update with better graphics and new gameplay modes lately in 2010.
