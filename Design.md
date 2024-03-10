@@ -13,6 +13,9 @@ To analyze the levels of "Pac-Man", 5 different categories can be reviewed:
 * Enemies: There are only four enemies in "Pac-Man", and these are Blinky, Pinky, Inky and Clyde; the red,pink blue and orange ghosts respectively. Each of these ghosts have their unique behavior patter, adding complexity to the game.
 * Collision Layout: Pac-Man collides with two things: walls and the ghosts. If Pac-man collides with a wall, he will not move untill the player presses another directional key. If Pac-Man collides with a ghosts, he will lose a life.
 
+![image](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/assets/160466224/228359a1-f337-4a8f-8963-f79b9fc5dba5)
+
+
 
 # Gameplay
 
