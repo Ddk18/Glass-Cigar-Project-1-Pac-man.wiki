@@ -25,14 +25,8 @@ Pac-Man's commercial success has become evident through its unprecedented revenu
 
 POR REVISAR 
 
-"Pac-Man" is an iconic arcade game created by the Japanese company Namco, now known as Bandai Namco Entertainment. It was designed by Toru Iwatani, who drew inspiration from the concept of eating and the Japanese character for mouth, "kuchi," which resembles Pac-Man's shape.
+"Pac-Man" has been an iconic arcade game created by the Japanese company Bandai Namco Entertainment that was released in Japan in May 1980. It was designed by Toru Iwatani, who drew inspiration from the concept of eating and the Japanese character for mouth, which resembles Pac-Man's and was distributed internationally by Midway Games, which also released it in North America later the same year.
 
-The original Pac-Man arcade game was released in Japan in May 1980 and quickly became a global phenomenon. It was distributed internationally by Midway Games, which also released it in North America later that year.
+Over the years, "Pac-Man" has seen numerous adaptations and versions across various platforms, including home consoles, handheld devices, and computers. Some versions could be "Ms. Pac-Man", a popular sequel with new mazes and gameplay, and "Pac-Man Championship Edition", an update with better graphics and new gameplay modes.
 
-The hardware for the original Pac-Man arcade machine consisted of custom-designed components typical of early arcade cabinets. It featured a dedicated microprocessor, sound chips, and simple graphics hardware capable of rendering the game's iconic characters and maze-like levels.
-
-"Pac-Man" features a simple yet addictive gameplay premise. Players control the titular character, Pac-Man, navigating him through a maze filled with dots while avoiding four colorful ghosts: Blinky, Pinky, Inky, and Clyde. The goal is to clear each maze by eating all the dots while avoiding contact with the ghosts. Pac-Man can temporarily turn the tables on the ghosts by consuming power pellets, allowing him to chase and eat them for extra points.
-
-Over the years, "Pac-Man" has seen numerous adaptations and versions across various platforms, including home consoles, handheld devices, and computers. Some notable versions include "Ms. Pac-Man," a popular sequel featuring new maze layouts and gameplay mechanics, and "Pac-Man Championship Edition," a modern update with enhanced graphics and new gameplay modes.
-
-"Pac-Man" remains one of the most recognizable and beloved video game franchises globally, inspiring merchandise, spin-offs, animated series, and even a feature film. Its simple yet addictive gameplay, iconic characters, and enduring legacy continue to captivate audiences of all ages, making "Pac-Man" an integral part of gaming history.
+"Pac-Man" remains one of the most recognized video game franchises globally, inspiring merchandise, cameos, spin-offs and animated series. Its iconic character and enduring legacy made "Pac-Man" an important part of gaming history.
