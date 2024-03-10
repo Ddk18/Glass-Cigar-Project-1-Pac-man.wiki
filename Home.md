@@ -8,5 +8,7 @@ Pac-Man is a 1980 arcade game were players control the character with the same n
 _Pac-Man_
 
 ## Team Members
-Enzo
-Guille
+Enzo Anisa Megrini
+
+
+Guillem
