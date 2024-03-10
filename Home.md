@@ -12,7 +12,7 @@ Enzo Anisa Megrini ([Ddk18](https://github.com/Ddk18))
 * [Home](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki)
 * [General Analysis](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/General-analysis)
 * [UI](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/UI)
-*[Audio](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/Audio)
+* [Audio](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/Audio)
 
 Guillem Giménez Montealegre ([GuilleElToro](https://github.com/GuilleElToro))
 * [Art](https://github.com/Ddk18/Glass-Cigar-Project-1-Pac-man/wiki/Art)
