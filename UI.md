@@ -3,7 +3,7 @@
 Por revisar 
 
 
-##Intro:
+## Intro:
 The intro menu of Pac-Man is a short animation that shows off the basic data for the game: The high score, the name of the characters, the score points for each kind of dot and eating ghosts and the copywright disclaimer.
 
 ![](https://scontent.fbcn4-2.fna.fbcdn.net/v/t39.30808-6/431295321_1075102220385576_3235478090321426990_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=5f2048&_nc_ohc=yHApOJgstFAAX840A2C&_nc_ht=scontent.fbcn4-2.fna&cb_e2o_trans=t&oh=00_AfBlmtl_5JUAPcDUKgxpsJE00fi6q3Aw2LDIU_5brNSYlQ&oe=65F1D3C1)
