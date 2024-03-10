@@ -28,6 +28,7 @@ _Pac-Man Statue in the Comic-Con Museum's Character Hall of Fame_
 * Sound: Pac-Man featured simple sound hardware capable of producing basic tones and sounds, in wich featured the iconic music and SFX
 
 ![](https://preview.redd.it/after-41-years-i-finally-have-my-own-pac-man-arcade-game-v0-zchiqn6lugta1.jpg?width=640&crop=smart&auto=webp&s=54311b46f042aa3daea6934504d7467f70921b4b)
+
 _Pac-Man arcade_
 
 
@@ -39,4 +40,5 @@ Pac-Man has been an iconic arcade game created by the Japanese company Bandai Na
 Over the years, "Pac-Man" has went trough multiples adaptations and versions across various platforms. Some versions could be "Ms. Pac-Man", a popular sequel with new mazes and gameplay one year after the release of the original game, and "Pac-Man Championship Edition", an update with better graphics and new gameplay modes lately in 2010.
 
 ![](https://i.pinimg.com/736x/c0/91/23/c09123f1bf76deb731f044d6fa8fb7a4.jpg)
+
 _Toru Iwatani original sketches for the game_
